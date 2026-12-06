@@ -1,5 +1,9 @@
 # The World in One Day — 6 December 2026
 
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/wangmin-muse/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/wangmin-muse/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
 A newspaper front page summing up Sunday 6 December 2026 in one image.
 
 ## The image
@@ -44,4 +48,8 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py   # copy it to out/entry.png
   same file.
 - Text checked by eye: date prominent, four stories distinct, no
   overlap, no garbled text, briefs all visible.
+
+---
+
+<sub>Entered in [news-image-20261206](https://make.fun/bounty/news-image-20261206) on make.fun.</sub>
 
